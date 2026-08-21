@@ -94,6 +94,9 @@ const SiteFooter = ({
         <div className="row text-center">
           <div className="col-12">
             <img src={logosGobierno} alt="Secretaría de Cultura e INAH" className="logos-gov" />
+	    <p className="footer-credit">
+	  	Dirección de Innovación / Coordinación Nacional de Desarrollo Institucional / Instituto Nacional de Antropología e Historia
+	    </p>
           </div>
         </div>
       </div>
