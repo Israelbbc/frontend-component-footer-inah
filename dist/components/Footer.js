@@ -99,7 +99,9 @@ var SiteFooter = function SiteFooter(_ref) {
     src: logosGobierno,
     alt: "Secretar\xEDa de Cultura e INAH",
     className: "logos-gov"
-  })))));
+  }), /*#__PURE__*/React.createElement("p", {
+    className: "footer-credit"
+  }, "Direcci\xF3n de Innovaci\xF3n / Coordinaci\xF3n Nacional de Desarrollo Institucional / Instituto Nacional de Antropolog\xEDa e Historia")))));
 };
 SiteFooter.propTypes = {
   logo: PropTypes.string,
